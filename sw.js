@@ -1,5 +1,5 @@
 // Reel Finder service worker: offline app shell, cached posters, last-known TMDB data
-const V = 'reel-v3';
+const V = 'reel-v4';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 const IMG = 'reel-img-v1', API = 'reel-api-v1', FONT = 'reel-font-v1';
 
