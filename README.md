@@ -10,8 +10,4 @@ Cloudflare Pages, connected to this repo. No build step: build command empty, ou
 This product uses the TMDB API but is not endorsed or certified by TMDB.
 
 ## Automatic deploys
-Every push to `main` uploads the app to the existing Cloudflare Pages project through GitHub Actions (`.github/workflows/deploy.yml`).
-It needs, in the repo's Settings → Secrets and variables → Actions:
-- Secret `CLOUDFLARE_API_TOKEN` (Cloudflare token with the Cloudflare Pages: Edit permission)
-- Secret `CLOUDFLARE_ACCOUNT_ID`
-- Variable `CF_PAGES_PROJECT` (the Pages project name)
+Cloudflare Pages is connected to this repo: every push to `main` goes live automatically.
